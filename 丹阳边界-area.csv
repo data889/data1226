@@ -1,0 +1,3 @@
+fid,full_id,osm_id,osm_type,boundary,wikipedia,wikidata,type,postal_code,name:zh_pinyin,name:zh-Hant,name:zh-Hans,name:zh,name:yue,name:wuu,name:war,name:vi,name:ur,name:tl,name:sv,name:ru,name:pl,name:pam,name:no,name:nl,name:nan,name:ko,name:ki,name:ja,name:it,name:fr,name:en,name,division_code,alt_name,admin_level
+"1",r5670793,"5670793",relation,administrative,"en:Danyang, Jiangsu",Q925293,boundary,"212300",Dānyáng Shì,丹陽市,丹阳市,丹阳市,丹陽,丹陽市,Danyang,Đan Dương,دانیانگ، جیانگسو,Danyang,Danyang,Даньян,Danyang,Danyang,Danyang,Danyang,Tan-iông-chhī,단양시,Danyang,丹陽市,Danyang,Danyang,Danyang City,丹阳市,"321181","丹阳;Danyang","6"
+"2",r15625523,"15625523",relation,administrative,,,boundary,,,,,,,,,,,,,,,,,,,,,,,,,界牌镇,,,"8"

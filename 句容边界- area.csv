@@ -1,0 +1,6 @@
+fid,full_id,osm_id,osm_type,boundary,wikipedia,wikidata,type,postal_code,name:zh_pinyin,name:zh-Hant,name:zh-Hans,name:zh,name:yue,name:wuu,name:vi,name:ur,name:tl,name:sv,name:ru,name:pam,name:no,name:nl,name:nan,name:ko,name:ki,name:ja,name:it,name:id,name:fr,name:fa,name:en,name:de,name:cy,name,division_code,alt_name,admin_level
+"1",r5670798,"5670798",relation,administrative,"en:Jurong, Jiangsu",Q1334109,boundary,"212400",Jùróng Shì,句容市,句容市,句容市,句容,句容市,Cú Dung,جورونگ، جیانگسو,Jurong,Jurong,Цзюйжун,Jurong,Jurong,Jurong,Kù-iông-chhī,쥐룽시,Jurong,句容市,Jurong,Jurong,Jurong,ژورانگ,Jurong,Jurong,Jurong,句容市,"321183","句容;Jurong","6"
+"2",r13935597,"13935597",relation,administrative,,,boundary,,,,,下蜀镇,,,,,,,,,,,,,,,,,,,,,,下蜀镇,,,"8"
+"3",r13935598,"13935598",relation,administrative,,,boundary,,,,,宝华镇,,,,,,,,,,,,,,,,,,,,,,宝华镇,,,"8"
+"4",r14512263,"14512263",relation,administrative,,,boundary,,,,,黄梅街道,,,,,,,,,,,,,,,,,,,,,,黄梅街道,,,"8"
+"5",r15625568,"15625568",relation,administrative,,,boundary,,,,,,,,,,,,,,,,,,,,,,,,,,,崇明街道,,,"8"

@@ -1,0 +1,24 @@
+fid,full_id,osm_id,osm_type,boundary,population,alt_name:zh_pinyin,alt_name:zh-Hant,alt_name:zh-Hans,name:pt,alt_name:en,wikipedia,wikidata,type,name:zh_pinyin,name:zh-Hant,name:zh-Hans,name:zh,name:yue,name:wuu,name:war,name:vi,name:uk,name:tl,name:sv,name:ru,name:no,name:nl,name:nan,name:ko,name:ki,name:ja,name:it,name:fr,name:es,name:en,name:de,name,alt_name,admin_level
+"1",r4590513,"4590513",relation,administrative,,,,,,,en:Tongxiang,Q1204548,boundary,Tóngxiāng Shì,桐鄉市,桐乡市,桐乡市,桐鄉,桐乡市,Tongxiang,Đồng Hương,Тунсян,Tongxiang,Tongxiang,Тунсян,Tongxiang,Tongxiang,Tông-hiong-chhī,퉁샹시,Tongxiang,桐郷市,Tongxiang,Tongxiang,Tongxiang,Tongxiang,Tongxiang,桐乡市,"Tongxiang;桐乡","6"
+"2",r12766522,"12766522",relation,administrative,,,,,Wuzhen,Wuzhen Town,,,boundary,Wūzhèn Zhèn,烏鎮鎮,乌镇镇,,,,,,,,,,,,,,,,Wuzhen,Wuzhen,Wuzhen,Wuzhen,Wuzhen,乌镇镇,,"8"
+"3",r12982079,"12982079",relation,administrative,,,,,Longxiang,Longxiang Subdistrict,,,boundary,Lóngxiáng Jiēdào,龍翔街道,龙翔街道,,,,,,,,,,,,,,,,Longxiang,Longxiang,Longxiang,Longxiang,Longxiang,龙翔街道,,"8"
+"4",r12982080,"12982080",relation,administrative,,,,,Puyuan,Puyuan Town,,,boundary,Púyuàn Zhèn,濮院鎮,濮院镇,,,,,,,,,,,,,,,,Puyuan,Puyuan,Puyuan,Puyuan,Puyuan,濮院镇,,"8"
+"5",r13046464,"13046464",relation,administrative,,,,,Shuangta,Shuangta Village,,,boundary,Shuāngtǎ Cūn,雙塔村,双塔村,,,,,,,,,,,,,,,,Shuangta,Shuangta,Shuangta,Shuangta,Shuangta,双塔村,,"10"
+"6",r13046465,"13046465",relation,administrative,,,,,Baimadun,Baimadun Village,,,boundary,Báimǎdūn Cūn,白馬墩村,白马墩村,,,,,,,,,,,,,,,,Baimadun,Baimadun,Baimadun,Baimadun,Baimadun,白马墩村,,
+"7",r13051249,"13051249",relation,administrative,,,,,Xinweng,Xinweng Village,,,boundary,Xīnwēng Cūn,新翁村,新翁村,,,,,,,,,,,,,,,,Xinweng,Xinweng,Xinweng,Xinweng,Xinweng,新翁村,,
+"8",r13057577,"13057577",relation,administrative,,,,,,,,,boundary,,,,,,,,,,,,,,,,,,,,,,,,正福村,,
+"9",r13057578,"13057578",relation,administrative,,,,,,,,,boundary,,,,,,,,,,,,,,,,,,,,,,,,横港村,,"10"
+"10",r13067215,"13067215",relation,administrative,,,,,,,,,boundary,,,,,,,,,,,,,,,,,,,,,,,,虹桥村,,"10"
+"11",r13070665,"13070665",relation,administrative,,,,分水墩,Fenshuidun,Fenshuidun Village,,,boundary,Fēnshuǐdūn Cūn,分水墩村,分水墩村,,,,,,,,,,,,,,,,Fenshuidun,Fenshuidun,Fenshuidun,Fenshuidun,Fenshuidun,分水墩村,,"10"
+"12",r13073687,"13073687",relation,administrative,,,,星旗,Xingqi,Xingqi Village,,,boundary,Xīngqí Cūn,星旗村,星旗村,,,,,,,,,,,,,,,,Xingqi,Xingqi,Xingqi,Xingqi,Xingqi,星旗村,,"10"
+"13",r13109814,"13109814",relation,administrative,,,,,,,,,boundary,,,,,,,,,,,,,,,,,,,,,,,,颜家村,,"10"
+"14",r13122339,"13122339",relation,administrative,,"Xīn'gǎng;Xīngǎng Cūn;Xīngǎng",新港,新港,Xin'gang,"Xin'gang Village;Xingan;Xingan Village",,,boundary,Xīn'gǎng Cūn,新港村,新港村,,,,,,,,,,,,,,,,Xin'gang,Xin'gang,Xin'gang,Xin'gang,Xin'gang,新港村,,"10"
+"15",r13122659,"13122659",relation,administrative,,Yóuchēqiáo,油車橋,油车桥,Youcheqiao,Youcheqiao Village,,,boundary,Yóuchēqiáo Cūn,油車橋村,油车桥村,,,,,,,,,,,,,,,,Youcheqiao,Youcheqiao,Youcheqiao,Youcheqiao,Youcheqiao,油车桥村,,"10"
+"16",r13122660,"13122660",relation,administrative,,Xībāng,西浜,西浜,Xibang,Xibang Village,,,boundary,Xībāng Cūn,西浜村,西浜村,,,,,,,,,,,,,,,,Xibang,Xibang,Xibang,Xibang,Xibang,西浜村,,
+"17",r13138269,"13138269",relation,administrative,,,,,,,,,boundary,,,,,,,,,,,,,,,,,,,,,,,,杨园村,,"10"
+"18",r13138270,"13138270",relation,administrative,"2766","Yuánfēngcūn;Yuán fēng cūn;Yuán fēng;Yuánfēng",元豐,元丰,,"Yuanfeng Village;Yuan Feng Village",,,boundary,Yuánfēng Cūn,元豐村,元丰村,,,,,,,,,,,,,,,,,,,Yuanfeng,,元丰村,,"10"
+"19",r14299773,"14299773",relation,administrative,"1782","Chénjiācūn;Chén jiā cūn;Chénjiā;Chén jiā",陳家,陈家,,"Chenjia Village;Chen Jia Village",,,boundary,Chénjiā Cūn,陳家村,陈家村,,,,,,,,,,,,,,,,,,,Chenjia,,陈家村,,"10"
+"20",r14304188,"14304188",relation,administrative,"2137","Péngjiācūn;Péng jiā cūn;Péngjiā;Péng jiā",彭家,彭家,,"Pengjia Village;Peng Jia Village",,,boundary,Péngjiā Cūn,彭家村,彭家村,,,,,,,,,,,,,,,,,,,Pengjia,,彭家村,,"10"
+"21",r14317122,"14317122",relation,administrative,"38544","Héshān;Héshānzhèn;Hé shān zhèn",河山,河山,,"Heshan Town;He Shan Town;He Shan",,,boundary,Héshān Zhèn,河山鎮,河山镇,,,,,,,,,,,,,,,,,,,Heshan,,河山镇,,"8"
+"22",r14317123,"14317123",relation,administrative,"52211","Shímén;Shíménzhèn;Shí mén zhèn;Shí Mén Zhèn",石門,石门,,"Shimen Town;Shi Men Town;Shi Men",,,boundary,Shímén Zhèn,石門鎮,石门镇,,,,,,,,,,,,,,,,,,,Shimen,,石门镇,,"8"
+"23",r14326574,"14326574",relation,administrative,"2399","Báimǎtáng;Báimǎtángcūn;Bái mǎ táng cūn",白馬塘,白马塘,,"Baimatang Village;Bai Ma Tang Village;Bai Ma Tang",,,boundary,Báimǎtáng Cūn,白馬塘村,白马塘村,,,,,,,,,,,,,,,,,,,Baimatang,,白马塘村,,"10"

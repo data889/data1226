@@ -1,0 +1,2 @@
+fid,full_id,osm_id,osm_type,railway,network,addr:province,addr:postcode,addr:district,addr:city,subway,station,operator,disused:railway,wikidata,train,public_transport,name:zh,name:en,name,alt_name
+"1",n1579354026,"1579354026",node,station,,,,,,,,,,Q10877723,yes,station,义乌,Yiwu,义乌,"义乌站;义乌火车站;Yiwu Railway Station"

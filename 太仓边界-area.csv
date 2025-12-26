@@ -1,0 +1,9 @@
+fid,full_id,osm_id,osm_type,boundary,wikipedia,wikidata,type,name:zh_pinyin,name:zh-Hant,name:zh-Hans,name:zh,name:yue,name:wuu,name:vi,name:ur,name:tl,name:sv,name:ru,name:pl,name:no,name:nl,name:nan,name:ko,name:ki,name:ja,name:it,name:fr,name:fa,name:es,name:en,name:de,name:cy,name:cs,name,alt_name,admin_level
+"1",r4591593,"4591593",relation,administrative,en:Taicang,Q61985,boundary,Tàicāng Shì,太倉市,太仓市,太仓市,太倉,太倉,Thái Thương,تایکانگ,Taicang,Taicang,Тайцан,Taicang,Taicang,Taicang,Thài-chhng-chhī,타이창시,Taicang,太倉市,Taicang,Taicang,تایکانگ,Taicang,Taicang,Taicang,Taicang,Tchaj-cchang,太仓市,"Taicang;太仓","6"
+"2",r7802264,"7802264",relation,administrative,,Q10929691,boundary,,,,,,,,,,,,,,,,,,,,,,,,,,,城厢镇,,"8"
+"3",r7802776,"7802776",relation,administrative,,Q10911792,boundary,,,,,,,,,,,,,,,,,,,,,,,,,,,双凤镇,,"8"
+"4",r7802777,"7802777",relation,administrative,,Q6654051,boundary,,,,,,,,,,,,,,,,,,,,,,,,,,,浏河镇,,"8"
+"5",r7802778,"7802778",relation,administrative,,,boundary,,,,,,,,,,,,,,,,,,,,,,,,,,,娄东街道,,"8"
+"6",r7810856,"7810856",relation,administrative,,Q6112807,boundary,,,,,,,,,,,,,,,,,,,,,,,,,,,沙溪镇,,"8"
+"7",r7810857,"7810857",relation,administrative,,Q11149416,boundary,,,,,,,,,,,,,,,,,,,,,,,,,,,浮桥镇,,"8"
+"8",r7810858,"7810858",relation,administrative,,Q13831280,boundary,,,,,,,,,,,,,,,,,,,,,,,,,,,璜泾镇,,"8"
